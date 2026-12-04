@@ -1054,6 +1054,18 @@ export const PHDS = [
         'https://www.strafrecht2.uni-bayreuth.de/de/team/Wissenschaftliche-Mitarbeitende/index.html',
     },
   },
+  {
+    name: 'Paul Hendewerk',
+    initials: 'PH',
+    group: 'law',
+    image: '/team/paul-hendewerk.jpg',
+    research:
+      'Joined ARC in December 2026 at the Chair of Criminal Law, Criminal Procedure Law and IT Criminal Law.',
+    links: {
+      website:
+        'https://www.strafrecht2.uni-bayreuth.de/de/team/Wissenschaftliche-Mitarbeitende/index.html',
+    },
+  },
 ]
 
 // Discipline groupings for the doctoral researchers (render order).
