@@ -125,8 +125,7 @@ export const PROJECTS = {
 }
 
 // Upcoming events where ARC participates — chronological (soonest first).
-// Optional `image: '/events/<file>.jpg'` turns the card into a photo poster;
-// without one the card falls back to a typographic plate in the brand green.
+// Each card uses a logo, a photo (image) or an illustration selected by title (art).
 export const EVENTS = [
   {
     date: 'Dec 13–16, 2026',
@@ -140,11 +139,40 @@ export const EVENTS = [
       'Presenting our paper on collaborative synthetic data: letting organisations detect fraud together without handing over their data.',
     href: 'https://icis2026.aisconferences.org/',
   },
+  {
+    date: 'May 10–14, 2027',
+    title: 'CHI 2027',
+    // https://chi2027.acm.org/wp-content/themes/chi2027-custom/images/big-banner-logo2.svg
+    logo: '/events/chi-2027.svg',
+    location: 'Pittsburgh, PA, USA',
+    type: 'Conference',
+    blurb:
+      'Jannek Sekowski will present our study on human oversight of AI-ranked facial recognition results.',
+    href: 'https://chi2027.acm.org/',
+  },
 ]
 
 // Reverse-chronological track record: the most recent achievement is first,
 // so the page reads from the present (top) back in time (scrolling down).
 export const MILESTONES = [
+  {
+    period: 'December 2026',
+    items: [
+      {
+        track: 'Research',
+        title: 'Accepted at CHI ’27 — Pittsburgh',
+        text: '“Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists” — Can two independent reviewers prevent a false identification? In a controlled study with 300 participants, requiring both reviewers to agree blocked many individual errors. Yet some pairs chose the same wrong person from the AI-ranked list. The findings show how interface design, shared evidence and procedures for resolving disagreement shape the effectiveness of human oversight.',
+        authors: 'Sekowski, J. M., Müller, L., Deck, L., Buschek, D., & Kühl, N.',
+        paper:
+          'Independent but Not Uncoupled: Human Oversight of AI-Ranked Facial Recognition Candidate Lists',
+        properties: ['Accountable', 'Safe'],
+        project: 'FAIRLEA',
+        venue: 'ACM CHI Conference on Human Factors in Computing Systems, Pittsburgh',
+        year: 2027,
+        href: 'https://arxiv.org/abs/2612.42800',
+      },
+    ],
+  },
   {
     period: 'November 2026',
     items: [
